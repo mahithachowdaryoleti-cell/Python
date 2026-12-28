@@ -56,4 +56,11 @@ while True:
     process(line)
     
 
-    
+i = 0 
+items=(target)
+while i < len(items): 
+    if items[i] == target: 
+        break 
+    i += 1 
+else: 
+    print("not found")
