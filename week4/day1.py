@@ -57,10 +57,138 @@ while True:
     
 
 i = 0 
-items=(target)
+items=["target", "initial" ,"end"]
 while i < len(items): 
-    if items[i] == target: 
+    if items[i] == "target": 
         break 
     i += 1 
 else: 
     print("not found")
+    
+    
+# If/else problems
+
+n=int(input("Enter a number: "))
+if n%15==0:
+    print("FizzBuzz") 
+elif n%3==0:
+    print("Fizz")
+elif n%5==0:
+    print("Buzz")
+else:
+    print(n)
+    
+n=int(input("Enter a number: "))
+if n>0:
+    print("Positive")
+elif n<0:
+    print("Negative")
+else:
+    print("Zero")
+    
+year=int(input("ENter a year: "))
+if year%400==0:
+    print("Leap year")
+elif year %4==0 and year%100!=0:
+    print("Leap year")
+else:
+    print("Not a leap year")
+    
+a=int(input("Enter first number: "))
+b=int (input("NEter second number:"))
+c=int (input("Enter third number: "))
+if a>=b and a>=c:
+    print("Largest: ",a)
+elif b>=a and b>=c : 
+    print("Largest: ",b)
+else:
+    print("Largest: ", c)
+    
+    
+marks = int(input("Enter your marks: "))
+
+if marks < 0 or marks > 100:
+    print("Invalid Marks")
+elif marks >= 90:
+    print("Grade A")
+elif marks >= 80:
+    print("Grade B")
+elif marks >= 70:
+    print("Grade C")
+elif marks >= 60:
+    print("Grade D")
+elif marks >= 40:
+    print("Grade E")
+else:
+    print("Fail")
+    
+    
+n = int(input("Enter a number: "))
+
+if n % 2 == 0:
+    print("Even")
+else:
+    print("Odd")
+    
+ch=input("Enter a chracter:").lower()
+if len(ch)!=1 or not ch.isalpha():
+    print("Enter a valid character")
+elif ch in "aeiou":
+    print("Vowel")
+else:
+    print("Consonant")
+    
+    
+a = int(input("Enter side 1: "))
+b = int(input("Enter side 2: "))
+c = int(input("Enter side 3: "))
+
+if a<=0 or b<=0 or c<=0:
+    print("Invalid sides")
+elif a + b > c and b + c > a and a + c > b:
+    if a == b == c:
+        print("Equilateral Triangle")
+    elif a == b or b == c or a == c:
+        print("Isosceles Triangle")
+    else:
+        print("Scalene Triangle")
+else:
+    print("Invalid Triangle")
+    
+x = int(input("Enter x coordinate: "))
+y = int(input("Enter y coordinate: "))
+
+if x == 0 and y == 0:
+    print("Origin")
+elif x == 0:
+    print("Y-axis")
+elif y == 0:
+    print("X-axis")
+elif x > 0 and y > 0:
+    print("First Quadrant")
+elif x < 0 and y > 0:
+    print("Second Quadrant")
+elif x < 0 and y < 0:
+    print("Third Quadrant")
+else:
+    print("Fourth Quadrant")
+    
+a = float(input("Enter first number: "))
+b = float(input("Enter second number: "))
+op = input("Enter operator (+, -, *, /): ")
+
+if op == "+":
+    print("Result:", a + b)
+elif op == "-":
+    print("Result:", a - b)
+elif op == "*":
+    print("Result:", a * b)
+elif op == "/":
+    if b != 0:
+        print("Result:", a / b)
+    else:
+        print("Cannot divide by zero")
+else:
+    print("Invalid operator")
+    
+    
