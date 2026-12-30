@@ -273,3 +273,31 @@ while n>0:
     
 print("Number of digits: ",count)
 
+rows = int(input("Enter rows: "))
+cols = int(input("Enter columns: "))
+
+indices = []
+
+for i in range(rows):
+    for j in range(cols):
+        indices.append((i, j))
+
+print("Grid indices:")
+
+for position in indices:
+    print(position)
+    
+start = int(input("Enter start: "))
+stop = int(input("Enter stop: "))
+step = int(input("Enter step: "))
+offset = int(input("Enter offset: "))
+
+if step == 0:
+    print("Step cannot be zero")
+else:
+    total = 0
+
+    for i in range(start, stop, step):
+        total += i + offset
+
+    print("Sum:", total)
