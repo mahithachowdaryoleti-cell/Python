@@ -16,3 +16,5 @@ def p02_hollow_square(n=5):
         print()
         
 p02_hollow_square(5)
+
+print("Hello")
