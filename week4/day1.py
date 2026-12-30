@@ -192,3 +192,84 @@ else:
     print("Invalid operator")
     
     
+status=int(input("Enter http status code: "))
+match status:
+    case 200|201|204:
+        print("Success")
+    case 301|302:
+        print("Redirection")
+    case 400|401|403|404:
+        print("Client Error")
+    case code if 500<=code<=599:
+        print("Server Error")
+    case _:
+        print("Unknown status")
+        
+        
+day=input("Enter day: ").lower()
+match day:
+    case "saturday"|"sunday":
+        print("Weekend")
+    case "monday"|"Tuesday"|"wednesday"|"thursday"|"friday":
+        print("weekday")
+    case _:
+        print("Invalid day")
+        
+command={
+    "action":input("Enter direction: "),
+    "dir":input("Enter direction: ")
+    
+}
+match command:
+    case {"action":"move","dir":direction}:
+        print("MOving",direction)
+    case {"action":"stop"}:
+        print("Vehicle stopped")
+    case _:
+        print("Invalid Command")
+        
+ch=input("Enter a character: ")
+match ch:
+    case c if len(c)!=1:
+        print("Enter only one character")
+    case c if c.lower() in "aeiou" and c.isalpha():
+        print("Vowel")
+    case c if c.isaplha():
+        print("consonant")
+    case c if c.isdigit():
+        print("Digit")
+    case _:
+        print("Symbol")
+        
+n=int(input("Enter a number: "))
+n=abs(n)
+total=0
+while n>0:
+    digit=n%10
+    total+=digit
+    n//=10
+    
+print("Sum of digits:",total)
+
+n=int(input("Enter a number: "))
+sign=-1 if n<0 else 1
+n=abs(n)
+rev=0
+
+while n>0:
+    digit=n%10
+    rev=rev*10+digit
+    n//=10
+    
+print("Reverse:",sign*rev)
+
+n=abs(int(input("Enter a number:")))
+count=0
+if n==0:
+    count=1
+while n>0:
+    count+=1
+    n//=10
+    
+print("Number of digits: ",count)
+
